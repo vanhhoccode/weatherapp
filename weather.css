@@ -1,0 +1,107 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    margin-top: 50px;
+    width: 30%;
+    height: 80%;
+    background: linear-gradient(to right, #a8edea, #67d3f0);
+    color: #444444;
+    border-radius: 5px;
+}
+
+
+.input-bar {
+    width: 100%;
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+} 
+
+
+.input {
+    font-size: 18px;
+    background-color: transparent;
+    border: none;
+    border-bottom:1px  solid white ;
+    width: 60%;
+    padding: 10px 0px 5px 5px;
+}
+
+.search {
+    margin-right: 5px;
+}
+
+.input:focus {
+  outline: none;       /* Xoá đường viền xanh mặc định của trình duyệt */
+  border: none;        /* Xoá border nếu có */
+  box-shadow: none;    /* Xoá hiệu ứng bóng viền */
+  border-bottom:1px  solid white ;
+}
+
+
+.detail-weather {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.city {
+    margin: 10px;
+    font-size: 25px;
+}
+
+.Status {
+    margin: 10px;
+    font-size: 20px;
+}
+
+.icon {
+    margin: 10px;
+    height: 100px;
+    width: 100px;
+}
+
+.temperature {
+    margin: 10px;
+    font-size: 30px;
+    position: relative;
+}
+
+.temperature::after {
+    position: absolute;
+    content: "°C";
+    font-size: 15px;
+   
+}
+
+.detail-weather {
+    margin-top: 60px;
+}
+
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+td,th {
+   padding: 5px 0;
+}
+
+table {
+    width: 100%;
+    text-align: center;
+}
+
+th:nth-child(2), td:nth-child(2) {
+  padding-left: 150px !important; /* hoặc giá trị bạn muốn */
+}
+
+

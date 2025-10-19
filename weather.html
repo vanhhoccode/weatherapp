@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weatherapp.com</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+     <link rel="stylesheet" href="weather.css">
+</head>
+<body>
+    <div class="container">
+        <div class="input-bar">
+            <i class="fa-solid fa-magnifying-glass search"></i>
+            <input type="text" class = "input" id = "input" placeholder="Nhập tên thành phố">
+        </div>
+        <div class="detail-weather">
+            <p class="city">Hà Nội</p>
+            <p class="Status">Mưa</p>
+            <img class = "icon" src="https://cdn.weatherapi.com/weather/64x64/day/116.png
+" alt="Weather icon">
+            <p class = "temperature">26</p>
+        </div>
+        <hr>
+        <div class="footer">
+            <table>
+            <tr>
+                 <th>MT mọc</th>
+                 <th>MT lặn</th>  
+            </tr>
+            <tr>
+                 <td class="Sunset">--</td>
+                 <td class="Sunrise">--</td>
+            </tr>
+           
+             <tr>
+                 <th>Độ ẩm</th>
+                 <th>Gió</th>  
+            </tr>
+            <tr>
+                 <td class="Humudity">--</td>
+                 <td class = "wind">--</td>
+            </tr>
+             
+              
+
+            </table>
+          
+
+        </div>
+    </div>
+    <script src="weather.js"></script>
+</body>
+</html>
